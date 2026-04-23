@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wine Quality Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <div class="form-box">
+            <h1>Wine Quality <br> Prediction</h1>
+            <p class="subtitle">Enter wine chemical properties to check quality prediction</p>
+
+            <form id="wineForm">
+
+                <div class="input-group">
+                    <div class="input-field">
+                        <label>Fixed Acidity</label>
+                        <input type="number" name="fixed_acidity" step="any" required>
+                    </div>
+                    <div class="input-field">
+                        <label>Volatile Acidity</label>
+                        <input type="number" name="volatile_acidity" step="any" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <div class="input-field">
+                        <label>Citric Acid</label>
+                        <input type="number" name="citric_acid" step="any" required>
+                    </div>
+                    <div class="input-field">
+                        <label>Residual Sugar</label>
+                        <input type="number" name="residual_sugar" step="any" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <div class="input-field">
+                        <label>Free Sulfur Dioxide</label>
+                        <input type="number" name="free_sulfur_dioxide" step="any" required>
+                    </div>
+                    <div class="input-field">
+                        <label>Total Sulfur Dioxide</label>
+                        <input type="number" name="total_sulfur_dioxide" step="any" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <div class="input-field">
+                        <label>Density</label>
+                        <input type="number" name="density" step="any" required>
+                    </div>
+                    <div class="input-field">
+                        <label>pH</label>
+                        <input type="number" name="pH" step="any" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <div class="input-field">
+                        <label>Sulphates</label>
+                        <input type="number" name="sulphates" step="any" required>
+                    </div>
+                    <div class="input-field">
+                        <label>Alcohol</label>
+                        <input type="number" name="alcohol" step="any" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn">Predict</button>
+            </form>
+
+            <div id="result" class="result-box"></div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
